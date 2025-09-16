@@ -1,0 +1,19 @@
+{
+  "name": "taskflow-pro",
+  "version": "1.0.0",
+  "description": "A modern, real-time kanban board application",
+  "scripts": {
+    "install-all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "setup": "npm run install-all && cd backend && npm run init-db",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "start": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "test": "cd frontend && npm test && cd ../backend && npm test",
+    "db:reset": "cd backend && npm run db:reset"
+  },
+  "keywords": ["kanban", "taskflow", "project-management"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
